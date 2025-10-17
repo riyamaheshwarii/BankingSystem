@@ -69,7 +69,7 @@ CREATE TABLE transactions (
     FOREIGN KEY (user_id) REFERENCES users(id)
 );
 ```
-###3️⃣ Configure Database Connection
+### 3️⃣ Configure Database Connection
 
 In your DBConnection.java file, update the following:
 ```sql
@@ -78,7 +78,7 @@ private static final String USER = "root"; // your MySQL username
 private static final String PASSWORD = "your_mysql_password";
 ```
 
-###4️⃣ Run the Application
+### 4️⃣ Run the Application
 Using Command Line
 ```
 javac -cp ".;mysql-connector-j-9.4.0.jar" *.java
