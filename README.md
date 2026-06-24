@@ -87,7 +87,7 @@ java -cp ".;mysql-connector-j-9.4.0.jar" Main
 
 # 📜 License
 
-This project is open-source and available under the MIT License.
+This project is open-source.
 
 
 
